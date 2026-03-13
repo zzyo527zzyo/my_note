@@ -1,0 +1,283 @@
+{
+  "main": {
+    "id": "ef096b24044ea529",
+    "type": "split",
+    "children": [
+      {
+        "id": "eb3e5afa6adb03ac",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bfaca1c65fca2f8b",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "逆向/andorid逆向/逆向APK.md",
+                "mode": "source",
+                "source": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "逆向APK"
+            }
+          },
+          {
+            "id": "280e7511f6f3024c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "技术栈/Markdown/Markdown语法.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Markdown语法"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "af7f2d6c6ed8da84",
+    "type": "split",
+    "children": [
+      {
+        "id": "9beca9d231f3751f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d3749819d86d1e0f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "70a1ea62a4d18959",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 211.5
+  },
+  "right": {
+    "id": "1906679059a716db",
+    "type": "split",
+    "children": [
+      {
+        "id": "a21b80d7ccfe135c",
+        "type": "tabs",
+        "dimension": 36.388888888888886,
+        "children": [
+          {
+            "id": "38ce0c0196e7332d",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "逆向/andorid逆向/逆向APK.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "逆向APK 的大纲"
+            }
+          },
+          {
+            "id": "82562d65ac2a16da",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "bdb0dec9d4cd1684",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7a1956762373ae73",
+        "type": "tabs",
+        "dimension": 27.59259259259259,
+        "children": [
+          {
+            "id": "f466ce00c39d32ee",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "9a43309dfc4eb902",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "逆向/andorid逆向/逆向APK.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": false
+              },
+              "icon": "links-coming-in",
+              "title": "逆向APK 的反向链接列表"
+            }
+          },
+          {
+            "id": "575efe6adae5fb6c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "canvas/Rivotek三月初答辩白板.canvas",
+                "linksCollapsed": true,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Rivotek三月初答辩白板 的出链列表"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "3ef1b2ee77f104e9",
+        "type": "tabs",
+        "dimension": 36.01851851851852,
+        "children": [
+          {
+            "id": "19301f54ee238bff",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 200,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:新建数据库": false,
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "css-editor:Open CSS editor quick switcher": false,
+      "workspaces:管理工作区布局": false
+    }
+  },
+  "active": "280e7511f6f3024c",
+  "lastOpenFiles": [
+    "逆向/andorid逆向/逆向APK.md",
+    "Pasted image 20260307153437.png",
+    "Pasted image 20260313094331.png",
+    "Pasted image 20260308161616.png",
+    "Pasted image 20260307200531.png",
+    "逆向/andorid逆向/JNI.md",
+    "技术栈/Git/Git.md",
+    "技术栈/Android/广播.md",
+    "逆向/andorid逆向/签名校验/控制流混淆.md",
+    "逆向/andorid逆向/签名校验/v系列签名校验.md",
+    "技术栈/密码学/密码学.md",
+    "技术栈/密码学/编码方式.md",
+    "技术栈/Android/Fragment.md",
+    "技术栈/Android/Apk的打包和加固.md",
+    "技术栈/Android/网络请求.md",
+    "技术栈/Android/环境问题.md",
+    "技术栈/Android/spinner.md",
+    "技术栈/Android/ListView.md",
+    "技术栈/Android/Handler.md",
+    "技术栈/Android/DatePicker.md",
+    "技术栈/Android/事件分发消费.md",
+    "技术栈/Android/android 八股/Android_八股.md",
+    "技术栈/八股文/八股文.md",
+    "技术栈/Android/GridView.md",
+    "技术栈/Android/Intent.md",
+    "技术栈/Android/生命周期.md",
+    "技术栈/Docker/Docker.md",
+    "面试/实习面试时间.md",
+    "逆向/andorid逆向/SecuPay - 支付交易实时异常检测系统答辩文档.md",
+    "逆向/andorid逆向/签名校验",
+    "逆向/andorid逆向/images/reverse.png",
+    "技术栈/汉化",
+    "技术栈/密码学",
+    "技术栈/JVM/images/image01.png",
+    "技术栈/JVM/images/image02.png",
+    "canvas/Rivotek三月初答辩白板.canvas",
+    "Pasted image 20260303142311.png",
+    "Pasted image 20260303143522.png",
+    "技术栈/设计模式/images/image06.png",
+    "canvas/白板.canvas",
+    "技术栈/Android/Fragment",
+    "未命名 1",
+    "技术栈/Android/android 八股",
+    "技术栈/java/Socket",
+    "技术栈/java",
+    "技术栈/Android/数据持久化方式",
+    "技术栈/x86",
+    "未命名.canvas",
+    "测试白板.canvas"
+  ]
+}

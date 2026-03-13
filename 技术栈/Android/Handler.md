@@ -1,0 +1,4 @@
+主线程持有Handler系统，
+子线程拿到handler向Message Queue发送消息，
+Looper一直自旋从Message Queue获取消息，
+给主线程的Handler

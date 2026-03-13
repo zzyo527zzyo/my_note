@@ -1,0 +1,69 @@
+hr{
+    border: none;
+    height: 3px;
+    border-radius: 3px; /* 让边缘有点圆角 */
+    background: linear-gradient(
+        90deg, 
+        #ff0077,  /* 粉色 */
+        #ff6b08,  /* 橙色 */ 
+        #f9f871,  /* 黄色 */
+        #00ff99,  /* 荧光绿 */
+        #00ccff,  /* 亮蓝色 */
+        #9933ff,  /* 紫色 */
+        #ff0077   /* 回到粉色形成循环 */
+    );
+    background-size: 200% 100%; /* 为动画效果准备 */
+    animation: gradientFlow 3s ease infinite; /* 添加流动动画 */
+    opacity: 0.9;
+}
+
+/* 定义流动动画 */
+@keyframes gradientFlow {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* 二级标题 - 使用三级标题的样式（仅颜色不同） */
+.markdown-preview-view h2,
+.cm-s-obsidian .cm-header-2 {
+    color: #D35400; /* 保持二级标题的橙色 */
+    border-left: 4px solid #E67E22; /* 橙色边框 */
+    padding-left: 0.9em;
+    padding-top: 0.6em;
+    padding-bottom: 0.4em;
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    font-weight: 600;
+    background: linear-gradient(to right, rgba(211, 84, 0, 0.1), transparent); /* 橙色渐变背景 */
+}
+
+/* 三级标题 - 保持不变 */
+.markdown-preview-view h3,
+.cm-s-obsidian .cm-header-3 {
+    color: #3498DB;
+    border-left: 4px solid #5DADE2;
+    padding-left: 0.9em;
+    padding-top: 0.6em;
+    padding-bottom: 0.4em;
+    margin-top: 1.5em;
+    margin-bottom: 0.8em;
+    font-weight: 600;
+    background: linear-gradient(to right, rgba(52, 152, 219, 0.1), transparent);
+}
+
+/* 编辑模式适配 */
+.cm-s-obsidian .cm-header-2 {
+    background: linear-gradient(to right, rgba(211, 84, 0, 0.08), transparent) !important;
+}
+
+.cm-s-obsidian .cm-header-3 {
+    background: linear-gradient(to right, rgba(52, 152, 219, 0.08), transparent) !important;
+}

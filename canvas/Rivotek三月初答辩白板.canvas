@@ -1,0 +1,34 @@
+{
+	"nodes":[
+		{"id":"293f72a4f5a887bb","type":"group","x":-1740,"y":-40,"width":1160,"height":840,"color":"5","label":"一月份"},
+		{"id":"3fb100f10c0ef1fc","type":"file","file":"技术栈/Android/网络请求.md","x":-1740,"y":100,"width":460,"height":560,"color":"5"},
+		{"id":"2d02253853cc805d","type":"text","text":"","x":-400,"y":660,"width":250,"height":60},
+		{"id":"abc0c967e6a631f8","type":"text","text":"春节前：\n- [ ] JUC\n- [ ] [[JVM]]\n- [ ] Socket\n- [ ] 反射","x":-120,"y":160,"width":250,"height":300,"color":"4"},
+		{"id":"2cbd455cf7ee9b6a","type":"text","text":"春节：\n- [ ] [[设计模式]]\n- [ ] java基础\n\t- [ ] io流\n\t- [ ] stream流\n","x":160,"y":160,"width":250,"height":300,"color":"2"},
+		{"id":"27c8b30a5d05da66","type":"text","text":"春节后到现在：\n- [ ] 项目管理工具\n\t- [ ] [[Markdown语法]]\n\t- [ ] Gradle\n\t- [ ] Meaven\n\t- [ ] [[Git]]\n\t- [ ] [[Docker]]\n- [ ] [[Flutter]]\n- [ ] [[kotlin]]","x":440,"y":160,"width":250,"height":300,"color":"6"},
+		{"id":"8234066c51afcabc","type":"text","text":"- [ ] 撰写文章：\n\t- [ ] [[0基础浏览器插件逆向]]","x":720,"y":160,"width":250,"height":300,"color":"3"},
+		{"id":"ec8bfb588430758d","type":"text","text":"1月份主要是补基础：\n\n- [ ] 408\n- [ ] [[网络请求]] \n\t- [ ] [[网络请求#OkHttp]]\n\t- [ ] [[网络请求#Retrofit]]\n\t- [ ] Httpconnectionurl\n- [ ] 数据库\n\t- [ ] [[数据的持久化存储策略#ROOM]]\n\t- [ ] [[数据的持久化存储策略#SQLite]]\n- [ ] jetpact","x":-400,"y":160,"width":250,"height":360,"color":"5"},
+		{"id":"cd28e38e66417f8d","type":"text","text":"==Bootstrap ClassLoader==","x":-400,"y":-400,"width":250,"height":50,"color":"4"},
+		{"id":"5c313bf4844151e6","x":-400,"y":-140,"width":250,"height":50,"color":"4","type":"text","text":"==Application ClassLoader=="},
+		{"id":"eab4e723b182e008","x":-400,"y":-280,"width":250,"height":50,"color":"4","type":"text","text":"==Extension ClassLoader=="},
+		{"id":"85e21a31af3c0c04","type":"file","file":"技术栈/Android/数据持久化方式/数据持久化和跨进程通信.md","x":-1060,"y":100,"width":480,"height":560,"color":"5"},
+		{"id":"999b998e4720a67d","type":"text","text":"==Activity==","x":80,"y":-400,"width":250,"height":50,"color":"4"},
+		{"id":"726eb08da9078c1c","type":"text","text":"==View==","x":80,"y":-140,"width":250,"height":50,"color":"4"},
+		{"id":"c38ed7d68445031a","type":"text","text":"==ViewGroup==","x":80,"y":-280,"width":250,"height":50,"color":"4"}
+	],
+	"edges":[
+		{"id":"ebe96bb4ce905827","fromNode":"ec8bfb588430758d","fromSide":"right","toNode":"abc0c967e6a631f8","toSide":"left","color":"4"},
+		{"id":"e4747725d1dcee5f","fromNode":"abc0c967e6a631f8","fromSide":"right","toNode":"2cbd455cf7ee9b6a","toSide":"left","color":"4"},
+		{"id":"f32919bfcc112194","fromNode":"2cbd455cf7ee9b6a","fromSide":"right","toNode":"27c8b30a5d05da66","toSide":"left","color":"4"},
+		{"id":"7363e6a5fefe7366","fromNode":"27c8b30a5d05da66","fromSide":"right","toNode":"8234066c51afcabc","toSide":"left","color":"4"},
+		{"id":"818c8b57b45eb456","fromNode":"ec8bfb588430758d","fromSide":"left","toNode":"293f72a4f5a887bb","toSide":"right","color":"6"},
+		{"id":"8fd12ab15c1a9c32","fromNode":"5c313bf4844151e6","fromSide":"left","toNode":"eab4e723b182e008","toSide":"left","color":"6"},
+		{"id":"e02ed86315746c46","fromNode":"eab4e723b182e008","fromSide":"left","toNode":"cd28e38e66417f8d","toSide":"left","color":"6","label":"向上"},
+		{"id":"521e121884001ae4","fromNode":"cd28e38e66417f8d","fromSide":"right","toNode":"eab4e723b182e008","toSide":"right","color":"4","label":"向下"},
+		{"id":"a2d526121b276f52","fromNode":"eab4e723b182e008","fromSide":"right","toNode":"5c313bf4844151e6","toSide":"right","color":"4"},
+		{"id":"35bf08184f8a455c","fromNode":"999b998e4720a67d","fromSide":"right","toNode":"c38ed7d68445031a","toSide":"right","color":"4","label":"向下分发"},
+		{"id":"9609bcb4e63c5141","fromNode":"c38ed7d68445031a","fromSide":"left","toNode":"999b998e4720a67d","toSide":"left","color":"6","label":"向上消费"},
+		{"id":"24226607da4686aa","fromNode":"726eb08da9078c1c","fromSide":"left","toNode":"c38ed7d68445031a","toSide":"left","color":"6"},
+		{"id":"a87b7d1cb124c36e","fromNode":"c38ed7d68445031a","fromSide":"right","toNode":"726eb08da9078c1c","toSide":"right","color":"4"}
+	]
+}
